@@ -1,3 +1,4 @@
+
 from math import isqrt
 
 def is_prime(n: int) -> bool:
